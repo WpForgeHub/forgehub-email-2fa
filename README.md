@@ -27,6 +27,14 @@ Protect administrator logins with a cryptographically random 6-digit single-use 
 | 8 single-use hashed recovery codes (Copy / Download `.txt`) | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Two-Factor Email OTP Login WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-email-2fa-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-email-2fa/releases).
@@ -37,3 +45,11 @@ Protect administrator logins with a cryptographically random 6-digit single-use 
 
 - Product Page & Pro: https://wpforgehub.com/product/email-2fa/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/email-2fa/](https://wpforgehub.com/product/email-2fa/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
