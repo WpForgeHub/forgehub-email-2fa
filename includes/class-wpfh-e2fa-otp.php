@@ -280,9 +280,9 @@ class WPFH_E2FA_OTP {
 		// Hold the session pending by clearing the auth cookie immediately.
 		wp_clear_auth_cookie();
 
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- WordPress core wp-login.php handles login POST nonce/auth.
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.NonceVerification.Missing -- WordPress core wp-login.php handles login POST nonce/auth.
 		$redirect_to = isset( $_REQUEST['redirect_to'] ) ? sanitize_url( wp_unslash( $_REQUEST['redirect_to'] ) ) : admin_url();
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- WordPress core wp-login.php handles login POST.
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.NonceVerification.Missing -- WordPress core wp-login.php handles login POST.
 		$rememberme = ! empty( $_REQUEST['rememberme'] );
 
 		$challenge = $this->create_pending_challenge( $user, $redirect_to, $rememberme );
