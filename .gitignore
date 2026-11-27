@@ -1,0 +1,8 @@
+tests/
+reports/
+dist/
+build/
+*.py
+*.zip
+.env
+credentials*

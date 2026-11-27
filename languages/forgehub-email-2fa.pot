@@ -1,0 +1,42 @@
+# Copyright (C) 2026 WPForgeHub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ForgeHub Two-Factor Email OTP Login 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wpforgehub.com/product/email-2fa/\n"
+"POT-Creation-Date: 2026-11-27 10:35+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: WPForgeHub <support@wpforgehub.com>\n"
+"X-Domain: forgehub-email-2fa\n"
+
+msgid "Settings"
+msgstr ""
+
+msgid "Priority Support & Pro"
+msgstr ""
+
+msgid "ForgeHub Email 2FA"
+msgstr ""
+
+msgid "Email 2FA"
+msgstr ""
+
+msgid "Two-Factor Email Verification"
+msgstr ""
+
+msgid "Verification Code"
+msgstr ""
+
+msgid "Verify & Log In"
+msgstr ""
+
+msgid "Resend Code"
+msgstr ""
+
+msgid "Back to Login"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
