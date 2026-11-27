@@ -37,8 +37,8 @@ if ( ! function_exists( 'wpfh_e2fa_fs' ) ) {
 			$fs_config = apply_filters(
 				'wpfh_e2fa_fs_config',
 				array(
-					'id'         => get_option( 'wpfh_e2fa_fs_id', '' ),
-					'public_key' => get_option( 'wpfh_e2fa_fs_public_key', '' ),
+					'id'         => get_option( 'wpfh_e2fa_fs_id', '46584' ),
+					'public_key' => get_option( 'wpfh_e2fa_fs_public_key', 'pk_097d141153703afcd2523e71ea02a' ),
 				)
 			);
 			$force_pro = defined( 'WPFH_E2FA_FORCE_PRO' ) && WPFH_E2FA_FORCE_PRO;
